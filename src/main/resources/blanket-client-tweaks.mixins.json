@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "io.github.blanketmc.blanket.mixin",
+  "compatibilityLevel": "JAVA_16",
+  "plugin": "io.github.blanketmc.blanket.MixinPlugin",
+  "client": [
+    "fixes.ClientPlayer_rotatePlayerWithMinecart",
+    "fixes.EnderDragonEntityRenderer_crystalMixin",
+    "fixes.Entity_clientDamageMixin",
+    "fixes.Entity_lavaDamageMixin",
+    "fixes.Entity_localIdMixin",
+    "fixes.HandledScreen_mouseCloseMixin",
+    "fixes.WolfEntity_tailSpinMixin",
+    "fixes.YggdrasilUserApiService_syncBlockListMixin",
+    "performance.BiomeAccess_predictionMixin",
+    "fixes.AmethystBlock_AmethystSoundFix"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

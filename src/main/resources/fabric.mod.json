@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "id": "blanket-client-tweaks",
+  "version": "${version}",
+  "name": "Blanket Client-tweaks",
+  "description": "Fixing annoying features while trying to stay VANILLA!",
+  "authors": [
+    "KosmX",
+    "FX - PR0CESS"
+  ],
+  "contact": {
+    "homepage": "https://www.curseforge.com/minecraft/mc-mods/blanket",
+    "sources": "https://github.com/BlanketMC/blanket-client-tweaks"
+  },
+  "license": "MIT",
+  "icon": "assets/blanket-client-tweaks/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "preLaunch": [
+      "io.github.blanketmc.blanket.ClientFixesPreLaunch"
+    ],
+    "client": [
+      "io.github.blanketmc.blanket.ClientFixes"
+    ],
+    "modmenu": [
+      "io.github.blanketmc.blanket.config.screen.BlanketConfigScreenProvider"
+    ]
+  },
+  "mixins": [
+    "blanket-client-tweaks.mixins.json"
+  ],
+  "depends": {
+    "fabricloader": ">=0.16.14",
+    "fabric-api": "*",
+    "java": ">=21",
+    "minecraft": "~1.21.1"
+  },
+  "custom": {
+    "modmenu": {
+      "links": {
+        "modmenu.discord": "https://discord.gg/hEwxgtcSVx"
+      }
+    }
+  }
+}
