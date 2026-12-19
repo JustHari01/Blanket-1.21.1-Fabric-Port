@@ -10,7 +10,8 @@
   ],
   "contact": {
     "homepage": "https://www.curseforge.com/minecraft/mc-mods/blanket",
-    "sources": "https://github.com/BlanketMC/blanket-client-tweaks"
+    "sources": "https://github.com/JustHari01/Blanket-1.21.1-Fabric-Port",
+    "issues": "https://github.com/JustHari01/Blanket-1.21.1-Fabric-Port/issues"
   },
   "license": "MIT",
   "icon": "assets/blanket-client-tweaks/icon.png",
